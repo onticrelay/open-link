@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="48" viewBox="0 0 72 48">
+  <defs>
+    <linearGradient id="settingsWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b66d27"/>
+      <stop offset="1" stop-color="#743812"/>
+    </linearGradient>
+    <linearGradient id="settingsCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4d5"/>
+      <stop offset="1" stop-color="#e1bd7d"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow"><circle cx="36" cy="26" r="21" fill="#2e1407" fill-opacity=".55"/></g>
+  <g id="button-body">
+    <circle cx="36" cy="23" r="21" fill="url(#settingsWood)" stroke="#4a2008" stroke-width="2"/>
+    <circle cx="36" cy="23" r="18.5" fill="none" stroke="#d18c44" stroke-opacity=".42"/>
+    <circle cx="36" cy="23" r="15" fill="url(#settingsCream)" stroke="#8b541f" stroke-width="2"/>
+    <path d="M25 31.5C31 36 41 36 47 31.5" fill="none" stroke="#6b3b15" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+    <path d="M27 13.5C32 9.8 40 9.8 45 13.5" fill="none" stroke="#fff9e3" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

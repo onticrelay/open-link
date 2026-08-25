@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 64" role="img" aria-label="Open-Link toolbar button surface">
+  <defs>
+    <linearGradient id="toolbar-face" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="var(--ol-toolbar-face-top, #f2dfb2)"/>
+      <stop offset="1" stop-color="var(--ol-toolbar-face-bottom, #d6b776)"/>
+    </linearGradient>
+    <filter id="toolbar-shadow" x="-12%" y="-12%" width="128%" height="132%"><feDropShadow dx="1.5" dy="3" stdDeviation="1.4" flood-color="var(--ol-toolbar-drop-shadow, #382116)" flood-opacity=".35"/></filter>
+  </defs>
+  <g filter="url(#toolbar-shadow)">
+    <path d="M10 8h60a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H10a8 8 0 0 1-8-8V16a8 8 0 0 1 8-8Z" fill="var(--ol-toolbar-side, #81502d)" stroke="var(--ol-toolbar-border, #56351f)" stroke-width="2"/>
+    <rect x="2" y="4" width="76" height="48" rx="8" fill="url(#toolbar-face)" stroke="var(--ol-toolbar-border, #56351f)" stroke-width="2"/>
+    <path d="M11 9h58a5 5 0 0 1 5 5" fill="none" stroke="var(--ol-toolbar-highlight, #fff7db)" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+    <path d="M8 45h64" fill="none" stroke="var(--ol-toolbar-inner-shadow, #8a5a36)" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="48" viewBox="0 0 420 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="panelWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d3512"/>
+      <stop offset="1" stop-color="#4a2109"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow"><rect x="2" y="4" width="416" height="42" rx="10" fill="#2b1105" fill-opacity=".48"/></g>
+  <g id="panel">
+    <rect x="1.5" y="1.5" width="417" height="41" rx="9" fill="url(#panelWood)" stroke="#3b1806" stroke-width="3" vector-effect="non-scaling-stroke"/>
+    <rect x="5" y="5" width="410" height="34" rx="7" fill="#240e03" stroke="#b16a2d" stroke-opacity=".58" stroke-width="2" vector-effect="non-scaling-stroke"/>
+    <rect x="8" y="8" width="404" height="28" rx="5" fill="#391806" stroke="#190802" stroke-opacity=".9" stroke-width="2" vector-effect="non-scaling-stroke"/>
+    <path d="M12 34H408" stroke="#8c4e1e" stroke-opacity=".25" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    <path d="M11 8H409" stroke="#c97935" stroke-opacity=".28" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

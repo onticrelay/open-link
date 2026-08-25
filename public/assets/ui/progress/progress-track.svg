@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="24" viewBox="0 0 232 24" preserveAspectRatio="none">
+  <defs><linearGradient id="trackInset" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1909"/><stop offset="1" stop-color="#5c3815"/></linearGradient></defs>
+  <g id="track"><rect x="1" y="2" width="230" height="20" rx="7" fill="#241005" stroke="#1b0902" stroke-width="2" vector-effect="non-scaling-stroke"/><rect x="3" y="4" width="226" height="16" rx="6" fill="#160802" stroke="#704015" stroke-opacity=".75" vector-effect="non-scaling-stroke"/><rect x="5" y="6" width="222" height="12" rx="4.5" fill="url(#trackInset)" stroke="#9a6329" stroke-opacity=".52" vector-effect="non-scaling-stroke"/><path d="M9 7.5H223" stroke="#c18a47" stroke-opacity=".24" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="M9 17H223" stroke="#160702" stroke-opacity=".8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></g>
+</svg>

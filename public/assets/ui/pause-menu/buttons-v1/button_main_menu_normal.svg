@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="480" viewBox="0 0 512 480" role="img" aria-label="main_menu normal pause menu button shell">
+  <defs>
+    <linearGradient id="face_main_menu_normal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc15a"/><stop offset=".55" stop-color="#f28b2f"/><stop offset="1" stop-color="#c75b1c"/></linearGradient>
+    <linearGradient id="depth_main_menu_normal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c75b1c"/><stop offset="1" stop-color="#5a341d"/></linearGradient>
+  </defs>
+  <g opacity="1">
+    <rect x="48" y="110" width="416" height="326" rx="88" fill="#753416" opacity="0.32"/>
+    <rect x="40" y="94" width="432" height="326" rx="88" fill="url(#depth_main_menu_normal)" stroke="#5a341d" stroke-width="14"/>
+    <rect x="40" y="44" width="432" height="326" rx="88" fill="url(#face_main_menu_normal)" stroke="#5a341d" stroke-width="14"/>
+    <rect x="60" y="64" width="392" height="286" rx="68" fill="none" stroke="#ffe5a5" stroke-width="8" opacity=".66"/>
+    <path d="M112 99C205 70 307 70 400 99" fill="none" stroke="#fff8df" stroke-width="13" stroke-linecap="round" opacity=".55"/>
+    <path d="M102 328C205 355 307 355 410 328" fill="none" stroke="#5a341d" stroke-width="10" stroke-linecap="round" opacity=".24"/>
+  </g>
+</svg>

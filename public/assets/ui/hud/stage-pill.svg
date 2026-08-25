@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="48" viewBox="0 0 72 48" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="stageOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb737"/>
+      <stop offset="1" stop-color="#e57908"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow"><rect x="2" y="5" width="68" height="41" rx="10" fill="#3b1c09" fill-opacity=".42"/></g>
+  <g id="pill">
+    <rect x="1.5" y="1.5" width="69" height="41" rx="10" fill="url(#stageOrange)" stroke="#9b5107" stroke-width="3"/>
+    <rect x="4" y="4" width="64" height="35" rx="7.5" fill="none" stroke="#ffc95d" stroke-opacity=".4"/>
+    <path d="M8 40H64" stroke="#793500" stroke-opacity=".62" stroke-width="2" stroke-linecap="round"/>
+    <path d="M10 7H62" stroke="#ffe08d" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M10 37H62" stroke="#a94d03" stroke-opacity=".55" stroke-linecap="round"/>
+  </g>
+</svg>

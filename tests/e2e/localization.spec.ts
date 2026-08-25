@@ -1,0 +1,63 @@
+import { expect, test } from '@playwright/test';
+import { disableImmersiveApis, startGame } from './helpers';
+
+test.beforeEach(async ({ page }) => {
+  await disableImmersiveApis(page);
+  await page.addInitScript(() => {
+    if (localStorage.getItem('open-link.settings') === null) localStorage.setItem('open-link.settings', JSON.stringify({ musicVolume: 70, soundVolume: 70, language: 'en' }));
+  });
+});
+
+test('switches the complete live UI between English and Simplified Chinese and restores the choice', async ({ page }, testInfo) => {
+  await page.goto('./');
+  await expect(page.getByTestId('play-button')).toHaveText('START');
+  await page.getByTestId('menu-settings-button').click();
+  await expect(page.getByTestId('settings-panel')).toContainText('SETTINGS');
+  await page.getByTestId('settings-language').selectOption('zh-CN');
+  await expect(page.getByTestId('settings-panel')).toContainText('设置');
+  await expect(page.getByTestId('settings-default-button')).toHaveText('恢复默认设置');
+  await page.screenshot({ path: `artifacts/phase-14/${testInfo.project.name}-zh-settings.png` });
+  await page.reload();
+  await expect(page.getByTestId('play-button')).toHaveText('开始游戏');
+  await startGame(page);
+  await expect(page.getByTestId('stage-number')).toContainText('第');
+  await expect(page.getByTestId('pause-button')).toHaveText('暂停');
+  await page.getByTestId('pause-button').click();
+  await expect(page.getByTestId('pause-panel')).toContainText('继续游戏');
+  await page.getByTestId('pause-settings-button').click();
+  await page.getByTestId('settings-language').selectOption('en');
+  await expect(page.getByTestId('settings-panel')).toContainText('SETTINGS');
+  await page.getByTestId('settings-back-button').click();
+  await page.getByTestId('resume-button').click();
+  await expect(page.getByTestId('pause-button')).toHaveText('Pause');
+  await page.keyboard.press('F6');
+  await expect(page.locator('.result-label')).toHaveText('STAGE CLEARED');
+  await expect(page.locator('.result-title')).toContainText('Stage');
+  await page.screenshot({ path: `artifacts/phase-14/${testInfo.project.name}-en-victory.png` });
+  await page.getByTestId('menu-return-button').click();
+  await page.getByTestId('menu-settings-button').click();
+  await page.getByTestId('settings-language').selectOption('zh-CN');
+  await page.getByTestId('settings-back-button').click();
+  await startGame(page);
+  await page.keyboard.press('F6');
+  await expect(page.locator('.result-label')).toHaveText('关卡完成');
+  await expect(page.locator('.result-title')).toContainText('第');
+  await page.screenshot({ path: `artifacts/phase-14/${testInfo.project.name}-zh-victory.png` });
+  await page.getByTestId('menu-return-button').click();
+  await page.getByTestId('menu-settings-button').click();
+  await page.getByTestId('settings-language').selectOption('en');
+  await page.getByTestId('settings-back-button').click();
+  await startGame(page);
+  await page.keyboard.press('F7');
+  await expect(page.locator('.result-label')).toHaveText("TIME'S UP!");
+  await expect(page.locator('.result-subtitle')).toHaveText('Try Again?');
+  await page.getByTestId('menu-return-button').click();
+  await page.getByTestId('menu-settings-button').click();
+  await page.getByTestId('settings-language').selectOption('zh-CN');
+  await page.getByTestId('settings-back-button').click();
+  await startGame(page);
+  await page.keyboard.press('F7');
+  await expect(page.locator('.result-label')).toHaveText('时间到！');
+  await expect(page.locator('.result-subtitle')).toHaveText('再试一次？');
+  await page.screenshot({ path: `artifacts/phase-14/${testInfo.project.name}-zh-failure.png` });
+});

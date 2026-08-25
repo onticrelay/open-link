@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="56" viewBox="0 0 640 56" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="railWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a5a25"/><stop offset="1" stop-color="#62310f"/></linearGradient>
+  </defs>
+  <g id="shadow"><path d="M22 7H618L638 54H2Z" fill="#291205" fill-opacity=".48"/><path d="M8 52H632" stroke="#251005" stroke-opacity=".75" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></g>
+  <g id="rail">
+    <path d="M22 2H618L637 50H3Z" fill="url(#railWood)" stroke="#4c230b" stroke-width="3" vector-effect="non-scaling-stroke"/>
+    <path d="M27 7H613L627 44H13Z" fill="none" stroke="#c27b39" stroke-opacity=".58" vector-effect="non-scaling-stroke"/>
+    <path d="M17 45H623" stroke="#3b1806" stroke-opacity=".72" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    <path d="M35 11H605" stroke="#e0a15d" stroke-opacity=".34" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    <path d="M23 37C128 31 212 42 318 35S513 42 619 34" fill="none" stroke="#3d1b08" stroke-opacity=".25" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Remotion Playback Diagnosis</title>
+  <style>body{margin:24px;background:#151515;color:#eee;font:14px ui-monospace,monospace}section{margin:22px 0}video{display:block;width:min(960px,100%);background:#000}pre{padding:12px;background:#222;white-space:pre-wrap}</style>
+  <h1>Remotion Playback Diagnosis</h1>
+  <p>Open this local page in Chrome or Safari. Each video logs playback events and refreshes quality data once per second.</p>
+  <main id="tests"></main>
+  <script>
+    const files = [
+      ['Current MP4', '../../artifacts/remotion-animation-proof/animation-test.mp4'],
+      ['Compatible MP4', '../../artifacts/remotion-animation-test/animation-test-h264-compatible.mp4'],
+      ['All-intra MP4', '../../artifacts/remotion-animation-test/animation-test-all-intra.mp4'],
+      ['WebM', '../../artifacts/remotion-animation-proof/animation-test.webm'],
+    ];
+    const eventNames = ['loadedmetadata','loadeddata','canplay','canplaythrough','play','playing','waiting','stalled','timeupdate','pause','ended','error'];
+    const root = document.querySelector('#tests');
+    files.forEach(([label, src]) => {
+      const section = document.createElement('section');
+      const title = document.createElement('h2'); title.textContent = label;
+      const video = document.createElement('video');
+      video.controls = true; video.autoplay = true; video.muted = true; video.playsInline = true; video.preload = 'auto'; video.src = src;
+      const log = document.createElement('pre'); const events = [];
+      eventNames.forEach((name) => video.addEventListener(name, () => events.push(`${new Date().toISOString()} ${name}`)));
+      const refresh = () => {
+        const q = video.getVideoPlaybackQuality ? video.getVideoPlaybackQuality() : {};
+        log.textContent = JSON.stringify({currentTime: video.currentTime, readyState: video.readyState, paused: video.paused, playbackRate: video.playbackRate, videoWidth: video.videoWidth, videoHeight: video.videoHeight, duration: video.duration, totalVideoFrames: q.totalVideoFrames, droppedVideoFrames: q.droppedVideoFrames, corruptedVideoFrames: q.corruptedVideoFrames, events: events.slice(-12)}, null, 2);
+      };
+      setInterval(refresh, 1000); refresh(); section.append(title, video, log); root.append(section);
+    });
+  </script>
+</html>

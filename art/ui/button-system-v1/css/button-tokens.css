@@ -1,0 +1,36 @@
+:root {
+  --ol-button-radius: 14px;
+  --ol-button-shadow-y: 5px;
+  --ol-button-border: #51331f;
+  --ol-button-label: #fff7df;
+  --ol-button-icon: #fff7df;
+  --ol-button-highlight: rgb(255 247 223 / .42);
+  --ol-button-shadow: rgb(53 32 18 / .45);
+  --ol-button-focus: #fff0a6;
+  --ol-button-primary: #6f9f35;
+  --ol-button-secondary: #d87b26;
+  --ol-button-danger: #a85332;
+  --ol-button-utility: #3f78ab;
+  --ol-button-ghost: #8a5b35;
+  --ol-button-disabled: #867a67;
+  --ol-button-disabled-label: #e5ddd0;
+  /* Gameplay toolbar: semantic tones and shared wood-tray treatment. */
+  --ol-toolbar-pause: #e8d3a8;
+  --ol-toolbar-shuffle: #e7963d;
+  --ol-toolbar-hint: #68ae61;
+  --ol-toolbar-body: #60371f;
+  --ol-toolbar-body-shadow: #352015;
+  --ol-toolbar-highlight: rgb(255 247 220 / .48);
+  --ol-toolbar-label: #382318;
+  --ol-toolbar-disabled: #8b8171;
+  --ol-toolbar-pause-top: #f8e4b2; --ol-toolbar-pause-bottom: #e9c97d;
+  --ol-toolbar-shuffle-top: #ffc66b; --ol-toolbar-shuffle-bottom: #e78328;
+  --ol-toolbar-hint-top: #92d87b; --ol-toolbar-hint-bottom: #57a958;
+  --ol-toolbar-button-width: 84px; --ol-toolbar-button-height: 66px; --ol-toolbar-face-height: 53px;
+  --ol-toolbar-icon-size: 28px; --ol-toolbar-icon-top: 6px; --ol-toolbar-label-size: 15px; --ol-toolbar-label-top: 38px;
+  --ol-toolbar-badge-size: 20px; --ol-toolbar-badge-font-size: 10px; --ol-toolbar-gap: 26px;
+  --ol-toolbar-dock-padding-x: 20px; --ol-toolbar-dock-height: 78px; --ol-toolbar-dock-rail-top: 8px; --ol-toolbar-dock-rail-height: 70px;
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  :root { --ol-toolbar-button-width: 72px; --ol-toolbar-button-height: 58px; --ol-toolbar-face-height: 47px; --ol-toolbar-icon-size: 25px; --ol-toolbar-icon-top: 6px; --ol-toolbar-label-size: 13px; --ol-toolbar-label-top: 34px; --ol-toolbar-badge-size: 19px; --ol-toolbar-gap: 12px; --ol-toolbar-dock-padding-x: 16px; --ol-toolbar-dock-height: 68px; --ol-toolbar-dock-rail-height: 61px; }
+}

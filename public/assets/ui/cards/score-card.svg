@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="56" viewBox="0 0 112 56">
+  <defs>
+    <linearGradient id="scorePaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff9e8"/>
+      <stop offset="1" stop-color="#efd4a3"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow"><rect x="2" y="5" width="108" height="49" rx="8" fill="#321709" fill-opacity=".48"/></g>
+  <g id="card">
+    <rect x="1.5" y="1.5" width="109" height="49" rx="8" fill="url(#scorePaper)" stroke="#8b5426" stroke-width="3"/>
+    <path d="M7 49H105" stroke="#65401f" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+    <rect x="4.5" y="4.5" width="103" height="43" rx="6" fill="#9c642e" fill-opacity=".06" stroke="#d1a86a" stroke-opacity=".5"/>
+    <rect x="6" y="6" width="100" height="40" rx="5" fill="none" stroke="#fffef4" stroke-opacity=".85"/>
+    <path d="M9 45H103" stroke="#b78650" stroke-opacity=".42" stroke-linecap="round"/>
+    <path d="M12 15C33 12 52 17 74 14S94 16 101 14" fill="none" stroke="#c49b60" stroke-opacity=".14" stroke-linecap="round"/>
+  </g>
+</svg>

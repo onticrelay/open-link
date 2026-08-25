@@ -1,0 +1,20 @@
+const selector = process.argv[2];
+if (!selector) throw new Error('Usage: node scripts/android-cdp-tap.mjs <selector>');
+const pages = await fetch('http://127.0.0.1:9222/json').then((response) => response.json());
+const page = pages.find((candidate) => candidate.type === 'page');
+if (!page) throw new Error('No debuggable WebView page found');
+const socket = new WebSocket(page.webSocketDebuggerUrl);
+await new Promise((resolve, reject) => { socket.addEventListener('open', resolve, { once: true }); socket.addEventListener('error', reject, { once: true }); });
+let id = 0;
+const call = (method, params = {}) => new Promise((resolve, reject) => {
+  const callId = ++id;
+  const listener = (event) => { const message = JSON.parse(String(event.data)); if (message.id !== callId) return; socket.removeEventListener('message', listener); message.error ? reject(new Error(JSON.stringify(message.error))) : resolve(message.result); };
+  socket.addEventListener('message', listener); socket.send(JSON.stringify({ id: callId, method, params }));
+});
+const evaluated = await call('Runtime.evaluate', { expression: `(()=>{const r=document.querySelector(${JSON.stringify(selector)})?.getBoundingClientRect();return r&&({x:r.x+r.width/2,y:r.y+r.height/2})})()`, returnByValue: true });
+const point = evaluated.result.value;
+if (!point) throw new Error(`Selector is not visible: ${selector}`);
+await call('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: point.x, y: point.y }] });
+await call('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+socket.close();
+console.log(JSON.stringify(point));

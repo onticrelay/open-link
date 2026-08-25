@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1296" height="72" viewBox="0 0 1296 72" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="hudWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8782f"/>
+      <stop offset=".18" stop-color="#9b5a20"/>
+      <stop offset=".7" stop-color="#7b4015"/>
+      <stop offset="1" stop-color="#5d2e10"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow">
+    <rect x="3" y="6" width="1290" height="64" rx="15" fill="#32170a" fill-opacity=".42"/>
+    <path d="M18 67H1278" stroke="#241005" stroke-opacity=".72" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g id="wood-body">
+    <rect x="1.5" y="1.5" width="1293" height="65" rx="14.5" fill="url(#hudWood)" stroke="#4a260e" stroke-width="3" vector-effect="non-scaling-stroke"/>
+    <rect x="6.5" y="6.5" width="1283" height="55" rx="10" fill="none" stroke="#d49748" stroke-opacity=".6" vector-effect="non-scaling-stroke"/>
+    <rect x="10" y="10" width="1276" height="48" rx="7" fill="#2d1305" fill-opacity=".12" stroke="#3a1806" stroke-opacity=".55" stroke-width="2" vector-effect="non-scaling-stroke"/>
+    <rect x="12" y="12" width="1272" height="44" rx="6" fill="#bd782f" fill-opacity=".18" stroke="#e0a153" stroke-opacity=".18" vector-effect="non-scaling-stroke"/>
+    <path d="M14 9H1282" stroke="#f0bc70" stroke-opacity=".32" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    <path d="M14 59H1282" stroke="#3e1c09" stroke-opacity=".65" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g id="wood-grain" fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke">
+    <path d="M22 23C152 17 226 28 356 21S589 29 732 21 997 27 1272 20" stroke="#55280d" stroke-opacity=".22"/>
+    <path d="M20 46C130 39 260 51 393 43S654 51 789 44 1072 50 1275 42" stroke="#d59448" stroke-opacity=".17"/>
+  </g>
+</svg>

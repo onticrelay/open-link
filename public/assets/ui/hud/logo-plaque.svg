@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48">
+  <defs>
+    <linearGradient id="plaqueWalnut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b4d1d"/>
+      <stop offset=".55" stop-color="#6d3512"/>
+      <stop offset="1" stop-color="#51250d"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow"><rect x="1" y="4" width="218" height="43" rx="9" fill="#2e1408" fill-opacity=".55"/></g>
+  <g id="plate">
+    <rect x="1.5" y="1.5" width="217" height="42" rx="9" fill="url(#plaqueWalnut)" stroke="#3c1b09" stroke-width="3"/>
+    <rect x="4" y="4" width="212" height="37" rx="7.5" fill="none" stroke="#e0a05b" stroke-opacity=".28" stroke-width="2"/>
+    <rect x="6" y="6" width="208" height="33" rx="6" fill="none" stroke="#c07836" stroke-opacity=".68" stroke-width="1.5"/>
+    <rect x="8" y="8" width="204" height="29" rx="5" fill="#321306" fill-opacity=".14" stroke="#301205" stroke-opacity=".55"/>
+    <path d="M11 8.5H209" stroke="#e3a05c" stroke-opacity=".35" stroke-linecap="round"/>
+    <path d="M11 37H209" stroke="#301306" stroke-opacity=".65" stroke-linecap="round"/>
+  </g>
+  <g id="grain" fill="none" stroke-linecap="round">
+    <path d="M14 17C54 13 84 21 126 16S181 20 206 15" stroke="#d28b48" stroke-opacity=".15"/>
+    <path d="M14 28C59 24 94 31 134 27S181 30 206 26" stroke="#321406" stroke-opacity=".2"/>
+  </g>
+</svg>

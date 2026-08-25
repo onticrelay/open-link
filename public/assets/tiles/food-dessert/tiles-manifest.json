@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "collection": "food-dessert",
+  "description": "Food and dessert tile assets for Open-Link.",
+  "assetCount": 24,
+  "imageStatus": "ready",
+  "defaults": {
+    "promptFile": "prompt.md",
+    "imageFile": "tile.png",
+    "canvas": {
+      "width": 512,
+      "height": 512,
+      "unit": "px"
+    },
+    "format": "png",
+    "colorMode": "rgba",
+    "background": "transparent",
+    "safeMargin": 48
+  },
+  "assets": [
+    { "id": "apple-pie", "category": "dessert", "directory": "apple-pie", "prompt": "apple-pie/prompt.md", "image": "apple-pie/tile.png" },
+    { "id": "blueberry-muffin", "category": "dessert", "directory": "blueberry-muffin", "prompt": "blueberry-muffin/prompt.md", "image": "blueberry-muffin/tile.png" },
+    { "id": "brownie", "category": "dessert", "directory": "brownie", "prompt": "brownie/prompt.md", "image": "brownie/tile.png" },
+    { "id": "chocolate-cake", "category": "dessert", "directory": "chocolate-cake", "prompt": "chocolate-cake/prompt.md", "image": "chocolate-cake/cake.png" },
+    { "id": "chocolate-chip-cookie", "category": "dessert", "directory": "chocolate-chip-cookie", "prompt": "chocolate-chip-cookie/prompt.md", "image": "chocolate-chip-cookie/cookie.png" },
+    { "id": "cinnamon-roll", "category": "dessert", "directory": "cinnamon-roll", "prompt": "cinnamon-roll/prompt.md", "image": "cinnamon-roll/tile.png" },
+    { "id": "cupcake", "category": "dessert", "directory": "cupcake", "prompt": "cupcake/prompt.md", "image": "cupcake/cupcake.png" },
+    { "id": "donut", "category": "dessert", "directory": "donut", "prompt": "donut/prompt.md", "image": "donut/donut.png" },
+    { "id": "french-fries", "category": "food", "directory": "french-fries", "prompt": "french-fries/prompt.md", "image": "french-fries/tile.png" },
+    { "id": "fruit-tart", "category": "dessert", "directory": "fruit-tart", "prompt": "fruit-tart/prompt.md", "image": "fruit-tart/tile.png" },
+    { "id": "hamburger", "category": "food", "directory": "hamburger", "prompt": "hamburger/prompt.md", "image": "hamburger/tile.png" },
+    { "id": "ice-cream-cone", "category": "dessert", "directory": "ice-cream-cone", "prompt": "ice-cream-cone/prompt.md", "image": "ice-cream-cone/tile.png" },
+    { "id": "lemon-tart", "category": "dessert", "directory": "lemon-tart", "prompt": "lemon-tart/prompt.md", "image": "lemon-tart/tile.png" },
+    { "id": "macaron", "category": "dessert", "directory": "macaron", "prompt": "macaron/prompt.md", "image": "macaron/tile.png" },
+    { "id": "pancake-stack", "category": "food", "directory": "pancake-stack", "prompt": "pancake-stack/prompt.md", "image": "pancake-stack/tile.png" },
+    { "id": "pepperoni-pizza", "category": "food", "directory": "pepperoni-pizza", "prompt": "pepperoni-pizza/prompt.md", "image": "pepperoni-pizza/tile.png" },
+    { "id": "popsicle", "category": "dessert", "directory": "popsicle", "prompt": "popsicle/prompt.md", "image": "popsicle/tile.png" },
+    { "id": "pretzel", "category": "food", "directory": "pretzel", "prompt": "pretzel/prompt.md", "image": "pretzel/tile.png" },
+    { "id": "pudding", "category": "dessert", "directory": "pudding", "prompt": "pudding/prompt.md", "image": "pudding/tile.png" },
+    { "id": "soft-serve", "category": "dessert", "directory": "soft-serve", "prompt": "soft-serve/prompt.md", "image": "soft-serve/tile.png" },
+    { "id": "strawberry-cake", "category": "dessert", "directory": "strawberry-cake", "prompt": "strawberry-cake/prompt.md", "image": "strawberry-cake/strawberry.png" },
+    { "id": "sundae", "category": "dessert", "directory": "sundae", "prompt": "sundae/prompt.md", "image": "sundae/tile.png" },
+    { "id": "sushi-roll", "category": "food", "directory": "sushi-roll", "prompt": "sushi-roll/prompt.md", "image": "sushi-roll/tile.png" },
+    { "id": "waffle", "category": "food", "directory": "waffle", "prompt": "waffle/prompt.md", "image": "waffle/tile.png" }
+  ]
+}

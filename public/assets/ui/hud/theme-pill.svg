@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="48" viewBox="0 0 136 48">
+  <defs>
+    <linearGradient id="themePaper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8e3"/>
+      <stop offset="1" stop-color="#efd39c"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow"><rect x="2" y="5" width="132" height="41" rx="10" fill="#3b1c09" fill-opacity=".42"/></g>
+  <g id="pill">
+    <rect x="1.5" y="1.5" width="133" height="41" rx="10" fill="url(#themePaper)" stroke="#9a6029" stroke-width="3"/>
+    <rect x="4" y="4" width="128" height="35" rx="7.5" fill="none" stroke="#c89453" stroke-opacity=".5"/>
+    <path d="M8 40H128" stroke="#704018" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+    <path d="M11 7H125" stroke="#fffdf0" stroke-opacity=".85" stroke-width="2" stroke-linecap="round"/>
+    <path d="M11 37H125" stroke="#b6854d" stroke-opacity=".5" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "open-link-ui-icons-v1",
+  "viewBox": "0 0 24 24",
+  "color": "currentColor",
+  "style": { "strokeWidth": 2.2, "linecap": "round", "linejoin": "round" },
+  "categories": {
+    "navigation": ["home", "play", "pause", "back", "close"],
+    "settings": ["settings", "music", "sound", "language"],
+    "journal": ["book", "cupcake", "coffee", "cake-slice", "chef-hat", "gift"],
+    "status": ["trophy", "lock", "star-filled", "star-empty"],
+    "common": ["chevron-left", "chevron-right", "chevron-up", "chevron-down", "check", "close"]
+  },
+  "requirements": { "externalResources": false, "embeddedFonts": false, "rasterImages": false, "complexFilters": false }
+}

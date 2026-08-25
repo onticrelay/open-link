@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Web and Android build outputs
+dist/
+android/build/
+android/app/build/
+android/.gradle/
+android/app/src/main/assets/web/
+
+# Local Android toolchains and emulator state
+.android-sdk/
+.android-avd/
+.android-user/
+.gradle-home/
+.gradle-local/
+.agents/
+
+# Signing and local Android configuration
+android/local.properties
+android/signing.properties
+android/private/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+
+# Third-party JDSherbert music is licensed for finished projects, not raw redistribution.
+public/assets/audio/music/*.ogg
+
+# Local OS/editor/runtime files
+.DS_Store
+test-results/
+playwright-report/
+blob-report/
+tmp/
+.tools/
+*.log
+
+# Development diagnostics and distribution outputs
+artifacts/
+android/artifacts/

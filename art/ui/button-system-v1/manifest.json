@@ -1,0 +1,10 @@
+{
+  "name": "open-link-svg-button-system-v1",
+  "scope": "static component assets and CSS only; no runtime integration",
+  "surfaces": { "button-base.svg": { "viewBox": "0 0 240 64", "variant": "filled", "color": "currentColor" }, "button-outline.svg": { "viewBox": "0 0 240 64", "variant": "ghost", "color": "currentColor" } },
+  "themes": ["primary", "secondary", "warning", "danger", "ghost", "disabled"],
+  "sizes": { "small": 40, "medium": 48, "large": 56 },
+  "states": ["normal", "hover", "pressed", "disabled", "focus-visible"],
+  "content": ["label-only", "icon-left", "icon-right", "icon-only"],
+  "constraints": { "raster": false, "filters": false, "externalResources": false, "embeddedFonts": false, "liveText": true }
+}

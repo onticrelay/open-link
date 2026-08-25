@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-Link Icon Mask Forensic Showcase</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #20150f; color: #fff7df; }
+  body { max-width: 980px; margin: 0 auto; padding: 32px; }
+  h1 { margin-top: 0; } .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card { padding: 16px; border-radius: 14px; background: #382318; } h2 { margin: 0 0 12px; font-size: 17px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; font-size: 12px; text-align: center; }
+  .sample { display: grid; min-height: 78px; place-items: center; border-radius: 10px; background: #0f0c0a; }
+  .sample.light { background: #fff8e7; } .sample.orange { background: #e78328; } .sample.green { background: #57a958; }
+  .raw { width: 50px; height: 50px; filter: invert(1); } .mask { width: 25px; height: 25px; background: currentColor; mask: var(--icon) center / contain no-repeat; -webkit-mask: var(--icon) center / contain no-repeat; }
+  .mask.x4 { width: 100px; height: 100px; } .brown { color: #5a321f; } .cream { color: #fff7df; filter: drop-shadow(0 1px 0 rgb(50 32 18 / .72)); }
+</style>
+<body>
+  <h1>Icon alpha-mask forensic showcase</h1>
+  <p>Each card compares the source asset with its production alpha-mask rendering. The enlarged black panels remove button color and shadow noise.</p>
+  <section class="grid">
+    <article class="card" style="--icon:url('../icons/actions/pause.svg')"><h2>Pause</h2><div class="row"><div class="sample"><img class="raw" src="../icons/actions/pause.svg" alt="Pause source"></div><div class="sample"><span class="mask x4 brown" aria-label="Pause alpha mask"></span></div></div><div class="row"><div class="sample light"><span class="mask brown"></span></div><div class="sample"><span class="mask brown"></span></div></div></article>
+    <article class="card" style="--icon:url('../icons/actions/shuffle.svg')"><h2>Shuffle</h2><div class="row"><div class="sample"><img class="raw" src="../icons/actions/shuffle.svg" alt="Shuffle source"></div><div class="sample"><span class="mask x4 cream" aria-label="Shuffle alpha mask"></span></div></div><div class="row"><div class="sample orange"><span class="mask cream"></span></div><div class="sample"><span class="mask cream"></span></div></div></article>
+    <article class="card" style="--icon:url('../icons/actions/hint.svg')"><h2>Hint</h2><div class="row"><div class="sample"><img class="raw" src="../icons/actions/hint.svg" alt="Hint source"></div><div class="sample"><span class="mask x4 cream" aria-label="Hint alpha mask"></span></div></div><div class="row"><div class="sample green"><span class="mask cream"></span></div><div class="sample"><span class="mask cream"></span></div></div></article>
+  </section>
+</body>

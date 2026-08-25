@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="48" viewBox="0 0 76 48">
+  <defs>
+    <linearGradient id="pauseFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6e7"/>
+      <stop offset=".58" stop-color="#f8dfad"/>
+      <stop offset="1" stop-color="#edc57e"/>
+    </linearGradient>
+  </defs>
+  <g id="contact-shadow">
+    <rect x="3" y="4.5" width="70" height="41" rx="11" fill="#4b2b17" fill-opacity=".36"/>
+  </g>
+  <g id="button-body">
+    <rect x="1.5" y="1.5" width="73" height="41.5" rx="11" fill="url(#pauseFace)" stroke="#a96c2e" stroke-width="3"/>
+    <rect x="4.5" y="4.5" width="67" height="35.5" rx="8" fill="none" stroke="#fffdf4" stroke-opacity=".52"/>
+    <path d="M9 9C23 5.8 53 5.8 67 9" fill="none" stroke="#fff" stroke-opacity=".48" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M9 36.5C24 39.5 52 39.5 67 36.5" fill="none" stroke="#a66d31" stroke-opacity=".22" stroke-linecap="round"/>
+  </g>
+</svg>

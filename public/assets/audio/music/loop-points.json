@@ -1,0 +1,10 @@
+{
+  "format": "seconds",
+  "notes": "WAV loop files also contain matching smpl forward-loop metadata. Use these points for OGG/HTMLAudio playback so the intro plays once and only the body repeats.",
+  "tracks": {
+    "forest-cabin": { "loopStart": 5.9, "loopEnd": 28.5, "crossfade": 1.2 },
+    "spring-meadow": { "loopStart": 5.4, "loopEnd": 28.5, "crossfade": 1.2 },
+    "rainy-cafe": { "loopStart": 5.4, "loopEnd": 26.0, "crossfade": 1.2 },
+    "cozy-afternoon": { "loopStart": 5.4, "loopEnd": 26.5, "crossfade": 1.2 }
+  }
+}
