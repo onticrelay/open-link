@@ -1,10 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import { developerPanelMarkup } from '../src/ui/developer-panel';
+import { developerToolsEnabled } from '../src/config/developer';
 import { defaultProgress, PROGRESS_KEY } from '../src/core/progression-storage';
 import { BEST_SCORE_KEY } from '../src/core/storage';
 import { parseDeveloperJump, resetDeveloperProgress, setDeveloperProgressStage } from '../src/core/developer-tools';
 
 describe('developer tools', () => {
+  it('requires an explicit build-time development flag', () => {
+    expect(developerToolsEnabled('1')).toBe(true);
+    expect(developerToolsEnabled(undefined)).toBe(false);
+    expect(developerToolsEnabled('true')).toBe(false);
+    expect(developerToolsEnabled('0')).toBe(false);
+  });
+
   it('renders no developer panel markup when tools are disabled', () => {
     expect(developerPanelMarkup(true)).toContain('data-testid="developer-panel"');
     expect(developerPanelMarkup(false)).toBe('');

@@ -49,6 +49,13 @@ describe('mobile responsive landscape metrics', () => {
 });
 
 describe('mobile responsive portrait metrics', () => {
+  it('compacts modal content from usable artwork width, not a device identity', () => {
+    expect(mobileResponsiveMetrics(338, 753).modalContentDensity).toBe('compact');
+    expect(mobileResponsiveMetrics(360, 640).modalContentDensity).toBe('compact');
+    expect(mobileResponsiveMetrics(412, 915).modalContentDensity).toBe('normal');
+    expect(mobileResponsiveMetrics(448, 997).modalContentDensity).toBe('normal');
+  });
+
   it('reserves stable HUD, board, and bottom-control zones', () => {
     for (const [width, height] of [[360, 720], [390, 844], [412, 915]] as const) {
       const metrics = mobileResponsiveMetrics(width, height);

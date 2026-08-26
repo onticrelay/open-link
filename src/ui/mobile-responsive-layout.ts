@@ -5,6 +5,8 @@ export interface MobileResponsiveMetrics {
   readonly safeHeight: number;
   readonly aspectRatio: number;
   readonly density: MobileUiDensity;
+  /** Modal content is compact only when its usable inner width is constrained. */
+  readonly modalContentDensity: 'compact' | 'normal';
   readonly hudHeight: number;
   readonly toolbarHeight: number;
   readonly gameplayGap: number;
@@ -48,6 +50,9 @@ export function mobileResponsiveMetrics(safeWidth: number, safeHeight: number): 
   if (portrait) {
     const heightProgress = clamp(0, (safeHeight - 720) / 195, 1);
     const density: MobileUiDensity = safeHeight < 780 || safeWidth < 375 ? 'compact' : safeHeight < 880 ? 'normal' : 'roomy';
+    // Result content uses 11% insets on each side. Keep the approved normal
+    // presentation until that usable artwork area becomes genuinely narrow.
+    const modalContentDensity = safeWidth * .78 <= 300 ? 'compact' : 'normal';
     const hudHeight = Math.round(clamp(72, safeHeight * .105, 88));
     const toolbarHeight = Math.round(clamp(78, safeHeight * .105, 92));
     const gameplayGap = Math.round(clamp(8, safeHeight * .012, 12));
@@ -57,7 +62,7 @@ export function mobileResponsiveMetrics(safeWidth: number, safeHeight: number): 
     const dialogMargin = Math.round(clamp(10, safeWidth * .035, 16));
     const buttonHeight = Math.round(clamp(46, 46 + heightProgress * 2, 48));
     return {
-      safeWidth, safeHeight, aspectRatio: safeHeight > 0 ? safeWidth / safeHeight : 0, density,
+      safeWidth, safeHeight, aspectRatio: safeHeight > 0 ? safeWidth / safeHeight : 0, density, modalContentDensity,
       hudHeight, toolbarHeight, gameplayGap, boardAvailableWidth, boardAvailableHeight,
       dialogMaxWidth: Math.max(0, safeWidth - dialogMargin * 2), dialogMaxHeight: Math.max(0, safeHeight - dialogMargin * 2),
       pausePanelWidth: Math.round(safeWidth * .92), settingsPanelWidth: Math.round(safeWidth * .94), resultPanelWidth: Math.round(safeWidth * .92),
@@ -85,7 +90,7 @@ export function mobileResponsiveMetrics(safeWidth: number, safeHeight: number): 
   const settingsPanelWidth = Math.round(clamp(450, Math.min(safeWidth * .69, safeHeight * 1.7), 600));
   const resultPanelWidth = Math.round(clamp(340, Math.min(safeWidth * .56, safeHeight * 1.05), 470));
   return {
-    safeWidth, safeHeight, aspectRatio: safeHeight > 0 ? safeWidth / safeHeight : 0, density,
+    safeWidth, safeHeight, aspectRatio: safeHeight > 0 ? safeWidth / safeHeight : 0, density, modalContentDensity: 'normal',
     hudHeight, toolbarHeight, gameplayGap, boardAvailableWidth, boardAvailableHeight,
     dialogMaxWidth: Math.max(0, safeWidth - dialogMargin * 2),
     dialogMaxHeight: Math.max(0, safeHeight - dialogMargin * 2),
@@ -139,5 +144,6 @@ const cssVariables: ReadonlyArray<readonly [keyof MobileResponsiveMetrics, strin
 
 export function applyMobileResponsiveMetrics(element: HTMLElement, metrics: MobileResponsiveMetrics): void {
   element.dataset.mobileUiDensity = metrics.density;
+  element.dataset.modalContentDensity = metrics.modalContentDensity;
   for (const [property, variable] of cssVariables) element.style.setProperty(variable, `${metrics[property]}px`);
 }
